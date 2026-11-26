@@ -91,6 +91,8 @@ layout: page
   </div>
 {% endif %}
 
+{% include no_positions_notice.liquid %}
+
 {% comment %}
   "Want to join the team?" banner – temporarily disabled; remove the comment tags to restore.
   {% assign head_member = site.members | where: 'team_head', true | first %}

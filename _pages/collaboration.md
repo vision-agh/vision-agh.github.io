@@ -56,6 +56,8 @@ nav_order: 7
 </div>
 {% endif %}
 
+{% include no_positions_notice.liquid %}
+
 {% assign head_member = site.members | where: "team_head", true | first %}
 {% assign contact_url = head_member.profile.email | prepend: "mailto:" %}
 {% include cta_banner.liquid title="Interested in working with us?" text="Joint projects, research visits, co-supervised theses and Erasmus+ exchanges." button="Contact us" url=contact_url %}

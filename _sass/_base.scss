@@ -3199,6 +3199,51 @@ html[data-theme="dark"] .home-logos img {
   }
 }
 
+// "No open positions" notice (main page, Team, Collaboration)
+.no-positions-notice {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 1.5rem 0 2rem;
+  padding: 1.25rem 1.6rem;
+  color: var(--global-text-color);
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-left: 5px solid var(--global-theme-color);
+  border-radius: 12px;
+
+  > i {
+    flex-shrink: 0;
+    font-size: 1.8rem;
+    color: var(--global-theme-color);
+  }
+
+  p {
+    margin: 0;
+    color: var(--global-text-color-light);
+  }
+
+  strong {
+    font-weight: 700;
+    color: var(--global-text-color);
+  }
+
+  .no-positions-notice-title {
+    margin-bottom: 0.3rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--global-text-color);
+  }
+
+  @media (max-width: 576px) {
+    padding: 1rem 1.1rem;
+
+    > i {
+      display: none;
+    }
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Sub-pages – common style matching the main page
 // ---------------------------------------------------------------------------
