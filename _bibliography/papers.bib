@@ -2,6 +2,41 @@
 ---
 References
 ==========
+@inproceedings{badap-agh:171764,
+  title         = {Demo: event-based motion estimation via FPGA-Accelerated Contrast Maximization},
+  author        = {Kowalczyk, Marcin and Filipkowski, Michal and Kryjak, Tomasz},
+  year          = {2026},
+  booktitle     = {FPL 2026 : 36th International Conference on Field-Programmable Logic and Applications : 7–11 September 2026, Ghent, Belgium : proceedings},
+  doi           = {10.23919/FPLCPS00026.2026.00080},
+  abstract      = {This demonstration presents an FPGA hardware accelerator for the Contrast Maximization (CM) algorithm, processing data from event-based cameras. The developed pipelined architecture addresses the problem of CM's high computational complexity, achieving up to 20x faster processing than a CPU while maintaining power consumption below 1 W. An interactive showcase on the Kria KV260 platform will demonstrate real-time motion estimation with a live visualization of the event frame and velocity vector.},
+  bibtex_show   = {true}
+}
+@inproceedings{badap-agh:171762,
+  title         = {Efficient FPGA hardware acceleration for event-based perception in mobile robotics},
+  author        = {Wzorek, Piotr and Kryjak, Tomasz and Gorgon, Marek},
+  year          = {2026},
+  booktitle     = {FPL 2026 : 36th International Conference on Field-Programmable Logic and Applications : 7–11 September 2026, Ghent, Belgium : proceedings},
+  pages         = {362--363},
+  doi           = {10.23919/FPLCPS00026.2026.00066},
+  abstract      = {Efficient processing of event-based data from neuromorphic sensors remains an open challenge for embedded systems. As part of my PhD research (expected completion 2027), I investigate hardware-aware GNN (Graph Neural Network) architectures implemented on FPGA reconfigurable logic for real-time processing of event streams from both visual and auditory neuromorphic sensors. The proposed designs enable continuous, asynchronous event-by-event inference following a dataflow architecture, leveraging time-directed graphs and PointNetConv-inspired convolution to preserve spatiotemporal sparsity. For event-based vision, the system performs real-time object classification on a heterogeneous SoC FPGA with deterministic latency and throughput. For event-based audio, dedicated architectures support both isolated word classification and keyword spotting from a continuous raw audio stream, with the latter demonstrated as the first end-to-end system integrating a NAS (Neuromorphic Auditory Sensor) and a GNN accelerator on a single FPGA device.},
+  bibtex_show   = {true}
+}
+@inproceedings{badap-agh:171647,
+  title         = {Embedded event-based vision for autonomous robotic perception},
+  author        = {Kryjak, Tomasz},
+  year          = {2026},
+  booktitle     = {Polish chapter of IEEE Robotics and Automation Society : scientific seminar : 2 October, 2026, Pozanań : [book of abstract]},
+  bibtex_show   = {true}
+}
+@inproceedings{badap-agh:171761,
+  title         = {From spikes to keywords: live demonstration of neuromorphic audio processing with Graph Neural Networks on FPGA7},
+  author        = {Matykiewicz, Wiktor and Wzorek, Piotr and Jeziorek, Kamil and Kryjak, Tomasz},
+  year          = {2026},
+  booktitle     = {FPL 2026 : 36th International Conference on Field-Programmable Logic and Applications : 7–11 September 2026, Ghent, Belgium : proceedings},
+  doi           = {10.23919/FPLCPS00026.2026.00081},
+  abstract      = {Real-time and low-power edge audio processing remain challenging, as conventional pipelines rely on fixed-rate signal preprocessing — such as Short-Time Fourier Transform (STFT) or Mel-Frequency Cepstral Coefficients (MFCC) extraction — before inference, introducing latency and computational overhead proportional to the aggregation window. An interesting alternative is event-based audio processing, where a Neuromorphic Auditory Sensor (NAS) encodes acoustic changes directly as sparse, asynchronous spike events. In this demonstration, we present the first end-to-end keyword spotting system integrating a NAS and a Graph Neural Network (GNN) on a single FPGA device. The system processes raw audio directly from the sensor to prediction without CPU involvement, achieving 87.43\% accuracy on the Google Speech Commands v2 dataset after 8-bit quantization, with end-to-end latency below 35 µs and an average power consumption of 1.12 W.},
+  bibtex_show   = {true}
+}
 @article{badap-agh:170304,
   title         = {Hardware-accelerated graph neural networks: an alternative approach for event-based audio classification and keyword spotting on SoC FPGA},
   author        = {Jeziorek, Kamil and Wzorek, Piotr and Blachut, Krzysztof and Nakano, Hiroshi and Dampfhoffer, Manon and Mesquida, Thomas and Nishi, Hiroaki and Dalgaty, Thomas and Kryjak, Tomasz},
